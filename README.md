@@ -40,25 +40,3 @@ The codebase is organized into isolated, self-contained modules progressing from
 *   **Framework:** Espressif ESP-IDF (Official C Framework)
 *   **Build System:** CMake / Ninja
 *   **Compiler:** `xtensa-esp32-elf-gcc`
-
----
-
-## How to Build and Flash
-
-Ensure your ESP-IDF environment is configured correctly, then run the following commands from the root of any specific module directory:
-
-1. **Set Target Microcontroller:**
-   ```bash
-   idf.py set-target esp32
-   ```
-
-2. **Configure (Optional):**
-   ```bash
-   idf.py menuconfig
-   ```
-
-3. **Build, Flash, and Monitor:**
-   ```bash
-   idf.py build flash monitor
-   ```
-*(Press `Ctrl + ]` to exit the serial monitor).*

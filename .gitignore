@@ -1,55 +1,66 @@
-# Prerequisites
-*.d
-
-# Object files
+# Compiled Object files
 *.o
 *.ko
 *.obj
 *.elf
 
-# Linker output
-*.ilk
-*.map
-*.exp
-
 # Precompiled Headers
 *.gch
 *.pch
 
-# Libraries
-*.lib
-*.a
-*.la
-*.lo
-
-# Shared objects (inc. Windows DLLs)
-*.dll
+# Compiled Dynamic libraries
 *.so
-*.so.*
 *.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
 
 # Executables
 *.exe
 *.out
 *.app
-*.i*86
-*.x86_64
+*.bin
 *.hex
 
-# Debug files
-*.dSYM/
-*.su
-*.idb
-*.pdb
+# --- ESP-IDF Specific ---
+build/
+build_*_*/
+sdkconfig
+sdkconfig.old
 
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
+# Component manager
+managed_components/
+dependencies.lock
 
-# debug information files
-*.dwo
+# IDI CI Build output
+build_summary_*.xml
+app_info_*.txt
+size_info_*.txt
+
+# Python cache (often used in ESP-IDF tools)
+.pytest_cache/
+__pycache__/
+
+# --- Arduino IDE Specific ---
+*.ino.bin
+*.ino.elf
+
+# --- IDE & Editor Configurations ---
+.vscode/
+.clangd/
+.ccls-cache/
+.project
+.cproject
+.settings/
+*.sublime-workspace
+*.sublime-project
+Thumbs.db
+Desktop.ini
