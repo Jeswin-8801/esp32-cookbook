@@ -31,7 +31,7 @@ The codebase is organized into isolated, self-contained modules progressing from
 ## 🛠️ Hardware & Tools
 
 ### Components Used
-*   **Microcontroller:** ESP32 Development Board (e.g., ESP32-WROOM-32)
+*   **Microcontroller:** ESP32 Development Board (Here I am using esp32 c3)
 *   **Sensors:** LM35 (Analog Temp), IR Obstacle Sensor (Digital Input)
 *   **Actuators/Outputs:** 10mm LEDs, Servo Motor (e.g., SG90)
 *   **Displays:** 16x2 Character LCD, SPI Display Module
